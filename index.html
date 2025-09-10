@@ -1,0 +1,410 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Spooky Landventure</title>
+  <link href="https://fonts.googleapis.com/css2?family=Creepster&display=swap" rel="stylesheet">
+
+  <!-- Bootstrap CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+  
+  <style>
+    body {
+      font-family: Arial, sans-serif;
+      background: url('https://cdn.pixabay.com/photo/2021/10/29/11/54/halloween-6751690_960_720.png') no-repeat center center fixed;
+      background-size: cover;
+      color: white;
+    }
+    h1, h2, h3, h4 {
+      font-family: "Creepster";
+      color: #ffcc66;
+    }
+    .navbar {
+      background: rgba(0,0,0,0.85);
+      box-shadow: 0 0 10px #ff7518;
+    }
+    .navbar-brand {
+      font-family: "Creepster";
+      color: #ffcc66;
+    }
+    .nav-link {
+      color: #ffcc66;
+      font-weight: bold;
+    }
+    .nav-link:hover {
+      color: #ff7518;
+    }
+    .maintitle {
+      background: rgba(0,0,0,0.62);
+      padding: 90px 30px;
+    }
+    .section {
+      background: rgba(0,0,0,0.72);
+      margin: 30px auto;
+      border-radius: 12px;
+      box-shadow: 0 0 15px rgba(255,117,24,0.14);
+      padding: 56px 20px;
+    }
+    .about-gif img {
+      max-width: 220px;
+      border-radius: 10px;
+      box-shadow: 0 0 10px rgba(255,117,24,0.6);
+    }
+    .btn-custom {
+      background: #ff7518;
+      color: white;
+      font-weight: bold;
+      border-radius: 8px;
+    }
+    .btn-custom:hover {
+      background: #e65c00;
+    }
+    footer {
+      background: rgba(0,0,0,0.92);
+      padding: 40px;
+      margin-top: 28px;
+    }
+    footer h4 {
+      font-family: "Creepster";
+      color: #ffcc66;
+    }
+    footer a {
+      color: #aaa;
+     
+    }
+    footer a:hover {
+      color: #ff7518;
+    }
+  </style>
+</head>
+<body>
+
+  <!-- Navbar -->
+  <nav class="navbar navbar-expand-lg sticky-top">
+    <div class="container">
+      <a class="navbar-brand" href="#">Spooky Landventure</a>
+      
+      <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+        <span class="navbar-toggler-icon bg-warning rounded"></span>
+      </button>
+
+      <div class="collapse navbar-collapse justify-content-end" id="navbarNav">
+
+        <ul class="navbar-nav">
+          <li class="nav-item"><a class="nav-link" href="#home">Home</a></li>
+          <li class="nav-item"><a class="nav-link" href="#about">About</a></li>
+          <li class="nav-item"><a class="nav-link" href="#download">Download</a></li>
+          <li class="nav-item"><a class="nav-link" href="#facts">Facts</a></li>
+          <li class="nav-item"><a class="nav-link" href="#overviews">Overviews</a></li>
+        </ul>
+
+      </div>
+    </div>
+  </nav>
+
+  <!-- Main -->
+  <section id="home" class="maintitle">
+    <div class="container">
+      <div class="row align-items-center">
+        <div class="col-lg-7">
+
+          <h2>Welcome to Spooky Landventure</h2>
+
+          <p>Step into a world where shadows glow, pumpkins smile, and mysteries wait to be discovered. 
+          Spooky Landventure is a magical place filled with exciting adventures, friendly frights, 
+          and just the right touch of mystery to keep children curious and entertained.</p>
+          <p>Here, kids can explore stories that are spooky but safe, meet characters who are both mysterious and fun, and learn lessons of bravery, friendship, and imagination along the way. Every corner of Spooky Landventure offers something new — from secret passages and enchanted forests to playful ghosts and magical creatures that guide you through the journey.</p>
+        </div>
+
+        <div class="col-lg-5 text-center">
+          <img src="pumps.gif" alt="Spooky Pumpkin">
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- About -->
+  <section id="about" class="section container">
+    <div class="row align-items-center">
+      <div class="col-md-8">
+
+        <h3>About</h3>
+
+        <p>Spooky Landventure is a special place that introduces children to fun and safe spooky stories. 
+        It features kid-friendly movies filled with adventure, mystery, and just the right amount of fright. 
+        Each story is designed to spark imagination while keeping the experience enjoyable and safe for young viewers.</p>
+        <p>Here, kids can meet brave characters, explore magical settings, and enjoy spooky adventures that make them laugh, think, and dream. Spooky Landventure shows that being a little scared can also be exciting and fun.</p>
+      </div>
+
+      <div class="col-md-4 text-center about-gif">
+        <img src="E8on.gif" alt="Spooky GIF">
+      </div>
+    </div>
+  </section>
+
+  <!-- Download Here-->
+
+  <section id="download" class="section">
+
+    <h3>Download Here</h3>
+
+    <p class="mb-4">
+      To enjoy the full Spooky Landventure experience, click the button below to download your spooky starter guide. 
+      This guide includes safe and fun activities that bring the adventure to life at home!
+    </p>
+
+    <div class="row row-cols-1 row-cols-md-2 g-4">
+      <div class="card bg-dark text-light shadow">
+        <div class="card-header text-warning fw-bold">Spooky Starter Guide</div>
+        <div class="card-body">
+
+          <h5 class="card-title">Download the Adventure</h5>
+
+          <p class="card-text">
+            Get your very own spooky starter guide filled with fun stories, puzzles, and magical activities for kids.
+          </p>
+
+          <a href=download class="btn btn-warning">Download Now</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- Facts -->
+  <section id="facts" class="section container">
+    <h3>Explore the Facts</h3>
+    <p>The idea of “spooky” has been around for centuries, starting from old folk tales and traditions that were meant to explain the unknown. Long ago, people used spooky stories to teach lessons, warn about dangers, or simply entertain families gathered around a fire. Ghost stories, myths about magical creatures, and legends of haunted places were passed down from generation to generation.</p>
+    <p>Over time, these tales became less about fear and more about fun. Communities began to celebrate spooky traditions, especially during harvest festivals and Halloween, turning scary stories into games, costumes, and playful pranks. The goal shifted from frightening people to bringing them together in laughter and imagination.</p>
+    <p>Today, the “spooky” theme has been adapted for kids in creative and safe ways. Movies, cartoons, and books show friendly ghosts, funny monsters, and magical adventures that inspire curiosity instead of fear. For children, spooky stories now mean exploring mysterious worlds, building courage, and enjoying the thrill of imagination — all while knowing they are safe.</p>
+    
+    <div class="text-center mt-3">
+      <img src="giphy.gif" alt="Spooky Fun" style="max-width:240px;">
+    </div>
+  </section>
+
+  <!-- Wednesday Netflix Series -->
+  <div class="container my-5">
+    <h3 class="text-center mb-4" style="font-family:'Creepster', cursive; color:#ffcc66;">Wednesday Netflix Series</h3>
+    <div class="row row-cols-1 row-cols-md-3 g-4">
+      
+      <!-- Wednesday Season 1 -->
+      <div class="col">
+        <div class="card h-100 bg-dark text-white border-warning">
+          <img src="https://static0.gamerantimages.com/wordpress/wp-content/uploads/2025/03/wednesday-addams-cropped.jpg"
+          class="card-img-top" alt="Wednesday Season 1 Poster">
+         
+         
+          <div class="card-body">
+            <h5 class="card-title">Wednesday Season 1</h5>
+
+            <p class="card-text">Released in 2022, Season 1 introduces Wednesday Addams at Nevermore Academy. She unravels mysteries, discovers her psychic powers, and investigates a monster threatening the town. The mix of gothic style, humor, and suspense made it a massive hit worldwide.</p>
+          
+          </div>
+
+          <div class="card-footer">
+            <small class="text-muted">Premiere: November 23, 2022</small>
+          </div>
+        </div>
+      </div>
+  
+      <!-- Wednesday Season 2 -->
+      <div class="col">
+        <div class="card h-100 bg-dark text-white border-warning">
+          <img src="https://deadline.com/wp-content/uploads/2023/01/wednesday.jpg"
+          class="card-img-top" alt="Wednesday Season 2 Teaser">
+
+
+          <div class="card-body">
+            <h5 class="card-title">Wednesday Season 2</h5> 
+
+            <p class="card-text">Released in 2025, This season continues Wednesday’s story with new mysteries and darker challenges. Fans can expect more supernatural twists, new characters at Nevermore Academy, and deeper exploration of Wednesday’s growing powers and relationships.</p>
+          
+          </div>
+          
+          <div class="card-footer">
+            <small class="text-muted">Premiere: August 6, 2025</small>
+          </div>
+        </div>
+      </div>
+  
+      <!-- Jenna Ortega -->
+      <div class="col">
+        <div class="card h-100 bg-dark text-white border-warning">
+          <img src="https://bollywoodfever.co.in/wp-content/uploads/2023/10/jenna-ortega.jpg"
+          class="card-img-top" alt="Jenna Ortega as Wednesday">
+          
+
+          <div class="card-body">
+            <h5 class="card-title">Jenna Ortega as Wednesday</h5>
+  
+            <p class="card-text">Jenna Ortega’s performance as Wednesday Addams received critical acclaim. Her deadpan humor, sharp wit, and iconic dance scene made the character a cultural phenomenon, inspiring trends on TikTok and memes worldwide.</p>
+          
+          </div>
+
+          <div class="card-footer">
+            <small class="text-muted">Lead Actress</small>
+          </div>
+        </div>
+      </div>
+  
+    </div>
+  </div>
+  
+  <!-- Spooky Children's Movies Overview -->
+  <section id="overviews" class="section">
+    <h3 class="text-center mb-4">Available Spooky Children's Movie (Overviews)</h3>
+    <div class="table-responsive">
+      <table class="table table-dark table-hover align-middle text-center">
+        <thead class="table-warning">
+          <tr>
+            <th>Movie #</th>
+            <th>Title</th>
+            <th>Year</th>
+          </tr>
+        </thead>
+
+        <tbody>
+
+        <tr>
+          <td>1</td>
+          <td>ParaNorman</td>
+          <td>2012</td>
+        </tr>
+
+        <tr>
+          <td>2</td>
+          <td>The Nightmare Before Christmas</td>
+          <td>1993</td>
+        </tr>
+
+        <tr>
+          <td>3</td>
+          <td>The Addams Family</td>
+          <td>2019</td>
+        </tr>
+
+        <tr>
+          <td>4</td>
+          <td>The Addams Family 2</td>
+          <td>2021</td>
+        </tr>
+
+        <tr>
+          <td>5</td>
+          <td>Coraline</td>
+          <td>2009</td>
+        </tr>
+
+        <tr>
+          <td>6</td>
+          <td>Alvin and the Chipmunks: Meet the Wolfman</td>
+          <td>2000</td>
+        </tr>
+
+        <tr>
+          <td>7</td>
+          <td>Monster Family</td>
+          <td>2017</td>
+        </tr>
+          
+        <tr>
+          <td>8</td>
+          <td>Corpse Bride</td>
+          <td>2005</td>
+        </tr>
+         
+        <tr>
+          <td>9</td>
+          <td>Happy Halloween, Scooby-Doo!</td>
+          <td>2020</td>
+        </tr>
+         
+        <tr>
+          <td>10</td>
+          <td>It's the Great Pumpkin, Charlie Brown</td>
+          <td>1966</td>
+        </tr>
+         
+        <tr>
+          <td>11</td>
+          <td>Mickey's House of Villains</td>
+          <td>2002</td>
+        </tr>
+         
+        <tr>
+          <td>12</td>
+          <td>Scary Godmother: Halloween Spooktakular</td>
+          <td>2003</td>
+        </tr>
+          
+        <tr>
+          <td>13</td>
+          <td>Monster House</td>
+          <td>2006</td>
+        </tr>
+         
+        <tr>
+          <td>14</td>
+          <td>Frankenweenie</td>
+          <td>2012</td>
+        </tr>
+         
+        <tr>
+          <td>15</td>
+          <td>Hotel Transylvania</td>
+          <td>2012</td>
+        </tr>
+         
+        <tr>
+          <td>16</td>
+          <td>Hotel Transylvania 2</td>
+          <td>2015</td>
+        </tr>
+         
+        <tr>
+          <td>17</td>
+          <td>Goosebumps</td>
+          <td>2015</td>
+        </tr>
+         
+        <tr>
+          <td>18</td>
+          <td>Goosebumps 2: Haunted Halloween</td>
+          <td>2018</td>
+        </tr>
+
+        </tbody>
+      </table>
+    </div>
+  </section>
+
+  <!-- Footer -->
+  <footer>
+    <div class="container">
+      <div class="row text-center text-md-start">
+        <div class="col-md-6 mb-3">
+          <h4>What We Do</h4>
+          <p><a>Haunted Tales</a></p>
+          <p><a>Spooky Insights</a></p>
+          <p><a>Paranormal Events</a></p>
+        </div>
+        <div class="col-md-6 mb-3">
+          <h4>About Us</h4>
+          <p><a>Our Story</a></p>
+          <p><a>Spooky News</a></p>
+        </div>
+        <div>
+          <h3>Contact Us</h3>
+          <p>If you have questions, suggestions, or need help, you can reach us at:</p>
+          <p>Email: <a href="mailto:spookylandventure@gmail.com" style="color:#ffcc66">spookylandventure@gmail.com</a></p>
+        </div>
+      </div>
+      <div class="text-center mt-3">&copy; 2025 Spooky Landventure | Designed by Clarice Barbosa | BSIT SM - 3101</div>
+    </div>
+  </footer>
+
+  
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
